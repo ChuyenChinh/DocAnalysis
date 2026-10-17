@@ -1,0 +1,14 @@
+# Ultralytics dataset config (PubLayNet 5-class YOLO subset).
+# On Kaggle, set `path` to the attached dataset root, e.g. /kaggle/input/publaynet-yolo.
+
+path: ../data/processed/yolo
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: Text
+  1: Title
+  2: List
+  3: Table
+  4: Figure

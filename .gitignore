@@ -1,0 +1,31 @@
+# Large data (not stored in git)
+data/raw/
+data/processed/
+
+# Training outputs and weights
+runs/
+*.pt
+*.onnx
+*.engine
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Notebooks and OS
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Experiment tracking
+wandb/
+
+# Dataset archives
+*.zip
+*.tar
+*.tar.gz

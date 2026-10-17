@@ -1,0 +1,9 @@
+ultralytics
+albumentations
+pycocotools
+matplotlib
+pandas
+pyyaml
+tqdm
+datasets 
+pillow

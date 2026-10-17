@@ -1,0 +1,34 @@
+# Train-time pixel-level augmentation only.
+# No rotation, perspective, affine, or other geometric warps
+# (layout boxes must stay aligned with page geometry).
+# Apply on the train split only. Run A sets enabled: false.
+
+enabled: true
+p: 0.5
+
+blur:
+  blur_limit: [3, 7]
+  p: 0.3
+
+motion_blur:
+  blur_limit: [3, 7]
+  p: 0.2
+
+gauss_noise:
+  var_limit: [10.0, 50.0]
+  p: 0.3
+
+iso_noise:
+  color_shift: [0.01, 0.05]
+  intensity: [0.1, 0.5]
+  p: 0.2
+
+random_brightness_contrast:
+  brightness_limit: 0.2
+  contrast_limit: 0.2
+  p: 0.4
+
+jpeg_compression:
+  quality_lower: 40
+  quality_upper: 90
+  p: 0.3

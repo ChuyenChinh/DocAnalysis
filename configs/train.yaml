@@ -1,0 +1,24 @@
+# Default training hyperparameters for Kaggle T4/P100 (YOLOv8s, imgsz 640).
+# Consumed by scripts/train.py. Keep YOLOv8 (do not silently upgrade).
+
+model: yolov8s.pt
+data: configs/data.yaml
+project: runs/detect
+name: yolov8s_publaynet
+exist_ok: true
+
+imgsz: 640
+epochs: 50
+batch: 16
+patience: 15
+seed: 42
+workers: 2
+
+pretrained: true
+optimizer: auto
+plots: true
+save: true
+resume: false
+
+# Disable Weights & Biases on Kaggle sessions.
+wandb: false
