@@ -72,6 +72,7 @@ python scripts/make_subset.py --raw-dir data/raw/publaynet --out-dir data/proces
 python scripts/coco_to_yolo.py --subset-dir data/processed/coco_subset --raw-img-dir data/raw/publaynet/images --out-dir data/processed/yolo
 
 Note: If pyarrow raises an Application Control policy has blocked this file DLL error when running load_dataset.py, run Get-ChildItem -Path .venv -Recurse | Unblock-File in PowerShell and retry.
+```
 
 ## Training (local)
 
