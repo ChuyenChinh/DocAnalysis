@@ -56,6 +56,23 @@ python scripts/coco_to_yolo.py
 
 PMC IDs are parsed from filenames; pages from the same article stay in one split. Train / val / test PMC-ID sets must not overlap.
 
+### Data pipeline
+
+Raw and processed datasets are gitignored. Run the three scripts below in order to download the PubLayNet subset from Hugging Face, split `val`
+into `val`/`test` by article (`PMC` ID), and convert annotations to Ultralytics YOLO format:
+
+```bash
+# 1. Stream raw COCO subset from Hugging Face (8,000 train + 1,500 val pages)
+python scripts/load_dataset.py --train-samples 8000 --val-samples 1500
+
+# 2. Article-aware subset & val/test split (seed=42 ensures identical splits across machines)
+python scripts/make_subset.py --raw-dir data/raw/publaynet --out-dir data/processed/coco_subset --max-train-pages 10000 --test-ratio 0.33 --seed 42
+
+# 3. Convert COCO JSONs to Ultralytics YOLO format under data/processed/yolo
+python scripts/coco_to_yolo.py --subset-dir data/processed/coco_subset --raw-img-dir data/raw/publaynet/images --out-dir data/processed/yolo
+
+Note: If pyarrow raises an Application Control policy has blocked this file DLL error when running load_dataset.py, run Get-ChildItem -Path .venv -Recurse | Unblock-File in PowerShell and retry.
+
 ## Training (local)
 
 Configs default to **YOLOv8s**, `imgsz=640`, `epochs=50`, `batch=16`, `patience=15`, `seed=42`, `workers=2`.
