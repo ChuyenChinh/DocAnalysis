@@ -2,7 +2,7 @@ from datasets import load_dataset
 from itertools import islice
 from tqdm import tqdm
 import os
-from PIL import Image
+import sys
 import json
 import argparse
 import shutil
@@ -79,3 +79,7 @@ if __name__ == "__main__":
         stream_split_to_coco("train", "train", args.train_samples, args.out_dir)
     if args.val_samples > 0:
         stream_split_to_coco("validation", "val", args.val_samples, args.out_dir)
+    print("All splits written", flush=True)
+    sys.stdout.flush()
+    sys.stderr.flush()
+    os._exit(0)  
