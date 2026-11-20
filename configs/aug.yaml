@@ -1,9 +1,7 @@
 # Train-time pixel-level augmentation only.
 # No rotation, perspective, affine, or other geometric warps
 # (layout boxes must stay aligned with page geometry).
-# Apply on the train split only. Run A sets enabled: false.
-
-enabled: true
+# Used on train images in Run B only. Run A bypasses this config.
 p: 0.5
 
 blur:
@@ -15,7 +13,8 @@ motion_blur:
   p: 0.2
 
 gauss_noise:
-  var_limit: [10.0, 50.0]
+  std_range: [0.0124, 0.0277]  # sqrt(pixel variance 10..50) / 255 (Albumentations 2)
+  mean_range: [0.0, 0.0]
   p: 0.3
 
 iso_noise:
@@ -29,6 +28,5 @@ random_brightness_contrast:
   p: 0.4
 
 jpeg_compression:
-  quality_lower: 40
-  quality_upper: 90
+  quality_range: [40, 90]
   p: 0.3
