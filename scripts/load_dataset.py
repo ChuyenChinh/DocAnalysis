@@ -82,4 +82,5 @@ if __name__ == "__main__":
     print("All splits written", flush=True)
     sys.stdout.flush()
     sys.stderr.flush()
-    os._exit(0)  
+    if "ipykernel" not in sys.modules:  
+        os._exit(0)  
