@@ -1,0 +1,994 @@
+[
+  {
+    "model": "yolov8s_A",
+    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_A\\best.pt",
+    "split": "test",
+    "condition": "clean",
+    "num_images": 990,
+    "num_instances": 9979,
+    "imgsz": 640,
+    "iou_thresh": 0.7,
+    "conf_thresh": null,
+    "precision": 0.95021,
+    "recall": 0.95079,
+    "map50": 0.96354,
+    "map50_95": 0.89867,
+    "speed_ms": {
+      "preprocess": 0.952,
+      "inference": 96.524,
+      "loss": 0.0,
+      "postprocess": 0.601
+    },
+    "per_class": {
+      "Text": {
+        "instances": 7025,
+        "precision": 0.94885,
+        "recall": 0.96698,
+        "map50": 0.97446,
+        "map50_95": 0.93934
+      },
+      "Title": {
+        "instances": 1505,
+        "precision": 0.96594,
+        "recall": 0.96279,
+        "map50": 0.97801,
+        "map50_95": 0.82674
+      },
+      "List": {
+        "instances": 507,
+        "precision": 0.88109,
+        "recall": 0.85996,
+        "map50": 0.88222,
+        "map50_95": 0.83693
+      },
+      "Table": {
+        "instances": 453,
+        "precision": 0.97558,
+        "recall": 0.98234,
+        "map50": 0.98976,
+        "map50_95": 0.95914
+      },
+      "Figure": {
+        "instances": 489,
+        "precision": 0.9796,
+        "recall": 0.98188,
+        "map50": 0.99322,
+        "map50_95": 0.93121
+      }
+    },
+    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\robustness\\yolov8s_A_clean",
+    "copied_plots": [],
+    "delta_map50_vs_clean": 0.0,
+    "delta_map50_95_vs_clean": 0.0
+  },
+  {
+    "model": "yolov8s_A",
+    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_A\\best.pt",
+    "split": "test",
+    "condition": "blur",
+    "num_images": 990,
+    "num_instances": 9979,
+    "imgsz": 640,
+    "iou_thresh": 0.7,
+    "conf_thresh": null,
+    "precision": 0.81519,
+    "recall": 0.49138,
+    "map50": 0.56174,
+    "map50_95": 0.46267,
+    "speed_ms": {
+      "preprocess": 1.0,
+      "inference": 95.669,
+      "loss": 0.0,
+      "postprocess": 0.372
+    },
+    "per_class": {
+      "Text": {
+        "instances": 7025,
+        "precision": 0.88531,
+        "recall": 0.62086,
+        "map50": 0.74361,
+        "map50_95": 0.6685
+      },
+      "Title": {
+        "instances": 1505,
+        "precision": 0.93658,
+        "recall": 0.60835,
+        "map50": 0.7294,
+        "map50_95": 0.55423
+      },
+      "List": {
+        "instances": 507,
+        "precision": 0.70346,
+        "recall": 0.31558,
+        "map50": 0.36104,
+        "map50_95": 0.31947
+      },
+      "Table": {
+        "instances": 453,
+        "precision": 0.81643,
+        "recall": 0.34362,
+        "map50": 0.39428,
+        "map50_95": 0.30163
+      },
+      "Figure": {
+        "instances": 489,
+        "precision": 0.73419,
+        "recall": 0.56851,
+        "map50": 0.58038,
+        "map50_95": 0.46952
+      }
+    },
+    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\robustness\\yolov8s_A_blur",
+    "copied_plots": [],
+    "delta_map50_vs_clean": -0.4018,
+    "delta_map50_95_vs_clean": -0.436
+  },
+  {
+    "model": "yolov8s_A",
+    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_A\\best.pt",
+    "split": "test",
+    "condition": "motion_blur",
+    "num_images": 990,
+    "num_instances": 9979,
+    "imgsz": 640,
+    "iou_thresh": 0.7,
+    "conf_thresh": null,
+    "precision": 0.93808,
+    "recall": 0.91142,
+    "map50": 0.94093,
+    "map50_95": 0.81796,
+    "speed_ms": {
+      "preprocess": 1.16,
+      "inference": 105.284,
+      "loss": 0.0,
+      "postprocess": 0.358
+    },
+    "per_class": {
+      "Text": {
+        "instances": 7025,
+        "precision": 0.9312,
+        "recall": 0.94648,
+        "map50": 0.96819,
+        "map50_95": 0.88914
+      },
+      "Title": {
+        "instances": 1505,
+        "precision": 0.95434,
+        "recall": 0.94352,
+        "map50": 0.96293,
+        "map50_95": 0.64513
+      },
+      "List": {
+        "instances": 507,
+        "precision": 0.87689,
+        "recall": 0.78698,
+        "map50": 0.84232,
+        "map50_95": 0.77501
+      },
+      "Table": {
+        "instances": 453,
+        "precision": 0.96202,
+        "recall": 0.92715,
+        "map50": 0.9535,
+        "map50_95": 0.88119
+      },
+      "Figure": {
+        "instances": 489,
+        "precision": 0.96593,
+        "recall": 0.95297,
+        "map50": 0.97769,
+        "map50_95": 0.89931
+      }
+    },
+    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\robustness\\yolov8s_A_motion_blur",
+    "copied_plots": [],
+    "delta_map50_vs_clean": -0.02261,
+    "delta_map50_95_vs_clean": -0.08071
+  },
+  {
+    "model": "yolov8s_A",
+    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_A\\best.pt",
+    "split": "test",
+    "condition": "gauss_noise",
+    "num_images": 990,
+    "num_instances": 9979,
+    "imgsz": 640,
+    "iou_thresh": 0.7,
+    "conf_thresh": null,
+    "precision": 0.94292,
+    "recall": 0.95135,
+    "map50": 0.96215,
+    "map50_95": 0.8945,
+    "speed_ms": {
+      "preprocess": 1.134,
+      "inference": 120.484,
+      "loss": 0.0,
+      "postprocess": 0.544
+    },
+    "per_class": {
+      "Text": {
+        "instances": 7025,
+        "precision": 0.94064,
+        "recall": 0.96998,
+        "map50": 0.97422,
+        "map50_95": 0.93821
+      },
+      "Title": {
+        "instances": 1505,
+        "precision": 0.96265,
+        "recall": 0.96478,
+        "map50": 0.97876,
+        "map50_95": 0.82404
+      },
+      "List": {
+        "instances": 507,
+        "precision": 0.86301,
+        "recall": 0.85734,
+        "map50": 0.87478,
+        "map50_95": 0.82643
+      },
+      "Table": {
+        "instances": 453,
+        "precision": 0.97064,
+        "recall": 0.98013,
+        "map50": 0.98997,
+        "map50_95": 0.95568
+      },
+      "Figure": {
+        "instances": 489,
+        "precision": 0.97766,
+        "recall": 0.98452,
+        "map50": 0.993,
+        "map50_95": 0.92816
+      }
+    },
+    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\robustness\\yolov8s_A_gauss_noise",
+    "copied_plots": [],
+    "delta_map50_vs_clean": -0.00139,
+    "delta_map50_95_vs_clean": -0.00417
+  },
+  {
+    "model": "yolov8s_A",
+    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_A\\best.pt",
+    "split": "test",
+    "condition": "iso_noise",
+    "num_images": 990,
+    "num_instances": 9979,
+    "imgsz": 640,
+    "iou_thresh": 0.7,
+    "conf_thresh": null,
+    "precision": 0.9516,
+    "recall": 0.94918,
+    "map50": 0.96407,
+    "map50_95": 0.89829,
+    "speed_ms": {
+      "preprocess": 1.139,
+      "inference": 114.822,
+      "loss": 0.0,
+      "postprocess": 0.657
+    },
+    "per_class": {
+      "Text": {
+        "instances": 7025,
+        "precision": 0.95033,
+        "recall": 0.96626,
+        "map50": 0.97462,
+        "map50_95": 0.93955
+      },
+      "Title": {
+        "instances": 1505,
+        "precision": 0.96747,
+        "recall": 0.95947,
+        "map50": 0.9788,
+        "map50_95": 0.82655
+      },
+      "List": {
+        "instances": 507,
+        "precision": 0.88683,
+        "recall": 0.85996,
+        "map50": 0.88384,
+        "map50_95": 0.83795
+      },
+      "Table": {
+        "instances": 453,
+        "precision": 0.97577,
+        "recall": 0.97792,
+        "map50": 0.98987,
+        "map50_95": 0.95605
+      },
+      "Figure": {
+        "instances": 489,
+        "precision": 0.97761,
+        "recall": 0.98229,
+        "map50": 0.99321,
+        "map50_95": 0.93137
+      }
+    },
+    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\robustness\\yolov8s_A_iso_noise",
+    "copied_plots": [],
+    "delta_map50_vs_clean": 0.00053,
+    "delta_map50_95_vs_clean": -0.00038
+  },
+  {
+    "model": "yolov8s_A",
+    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_A\\best.pt",
+    "split": "test",
+    "condition": "brightness_contrast",
+    "num_images": 990,
+    "num_instances": 9979,
+    "imgsz": 640,
+    "iou_thresh": 0.7,
+    "conf_thresh": null,
+    "precision": 0.91607,
+    "recall": 0.85289,
+    "map50": 0.8969,
+    "map50_95": 0.79142,
+    "speed_ms": {
+      "preprocess": 1.365,
+      "inference": 117.528,
+      "loss": 0.0,
+      "postprocess": 0.441
+    },
+    "per_class": {
+      "Text": {
+        "instances": 7025,
+        "precision": 0.92188,
+        "recall": 0.93423,
+        "map50": 0.95617,
+        "map50_95": 0.9029
+      },
+      "Title": {
+        "instances": 1505,
+        "precision": 0.96044,
+        "recall": 0.91894,
+        "map50": 0.9488,
+        "map50_95": 0.76056
+      },
+      "List": {
+        "instances": 507,
+        "precision": 0.83068,
+        "recall": 0.70636,
+        "map50": 0.7623,
+        "map50_95": 0.71093
+      },
+      "Table": {
+        "instances": 453,
+        "precision": 0.92104,
+        "recall": 0.87545,
+        "map50": 0.91863,
+        "map50_95": 0.8324
+      },
+      "Figure": {
+        "instances": 489,
+        "precision": 0.94634,
+        "recall": 0.82948,
+        "map50": 0.89858,
+        "map50_95": 0.75029
+      }
+    },
+    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\robustness\\yolov8s_A_brightness_contrast",
+    "copied_plots": [],
+    "delta_map50_vs_clean": -0.06664,
+    "delta_map50_95_vs_clean": -0.10725
+  },
+  {
+    "model": "yolov8s_A",
+    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_A\\best.pt",
+    "split": "test",
+    "condition": "jpeg_compression",
+    "num_images": 990,
+    "num_instances": 9979,
+    "imgsz": 640,
+    "iou_thresh": 0.7,
+    "conf_thresh": null,
+    "precision": 0.95473,
+    "recall": 0.94666,
+    "map50": 0.96368,
+    "map50_95": 0.89728,
+    "speed_ms": {
+      "preprocess": 1.491,
+      "inference": 117.066,
+      "loss": 0.0,
+      "postprocess": 0.463
+    },
+    "per_class": {
+      "Text": {
+        "instances": 7025,
+        "precision": 0.9491,
+        "recall": 0.96607,
+        "map50": 0.97377,
+        "map50_95": 0.93904
+      },
+      "Title": {
+        "instances": 1505,
+        "precision": 0.97094,
+        "recall": 0.96146,
+        "map50": 0.97637,
+        "map50_95": 0.82184
+      },
+      "List": {
+        "instances": 507,
+        "precision": 0.89768,
+        "recall": 0.8501,
+        "map50": 0.8856,
+        "map50_95": 0.83879
+      },
+      "Table": {
+        "instances": 453,
+        "precision": 0.97846,
+        "recall": 0.98013,
+        "map50": 0.98953,
+        "map50_95": 0.95897
+      },
+      "Figure": {
+        "instances": 489,
+        "precision": 0.97746,
+        "recall": 0.97556,
+        "map50": 0.99314,
+        "map50_95": 0.92775
+      }
+    },
+    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\robustness\\yolov8s_A_jpeg_compression",
+    "copied_plots": [],
+    "delta_map50_vs_clean": 0.00014,
+    "delta_map50_95_vs_clean": -0.00139
+  },
+  {
+    "model": "yolov8s_A",
+    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_A\\best.pt",
+    "split": "test",
+    "condition": "combined_scan",
+    "num_images": 990,
+    "num_instances": 9979,
+    "imgsz": 640,
+    "iou_thresh": 0.7,
+    "conf_thresh": null,
+    "precision": 0.83499,
+    "recall": 0.48379,
+    "map50": 0.54354,
+    "map50_95": 0.45294,
+    "speed_ms": {
+      "preprocess": 1.358,
+      "inference": 119.664,
+      "loss": 0.0,
+      "postprocess": 0.45
+    },
+    "per_class": {
+      "Text": {
+        "instances": 7025,
+        "precision": 0.87833,
+        "recall": 0.61863,
+        "map50": 0.68065,
+        "map50_95": 0.62721
+      },
+      "Title": {
+        "instances": 1505,
+        "precision": 0.96053,
+        "recall": 0.59824,
+        "map50": 0.68453,
+        "map50_95": 0.52014
+      },
+      "List": {
+        "instances": 507,
+        "precision": 0.73398,
+        "recall": 0.36489,
+        "map50": 0.41978,
+        "map50_95": 0.3749
+      },
+      "Table": {
+        "instances": 453,
+        "precision": 0.78384,
+        "recall": 0.33996,
+        "map50": 0.38839,
+        "map50_95": 0.31896
+      },
+      "Figure": {
+        "instances": 489,
+        "precision": 0.81827,
+        "recall": 0.49723,
+        "map50": 0.54433,
+        "map50_95": 0.42349
+      }
+    },
+    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\robustness\\yolov8s_A_combined_scan",
+    "copied_plots": [],
+    "delta_map50_vs_clean": -0.42,
+    "delta_map50_95_vs_clean": -0.44573
+  },
+  {
+    "model": "yolov8s_B",
+    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_B\\best.pt",
+    "split": "test",
+    "condition": "clean",
+    "num_images": 990,
+    "num_instances": 9979,
+    "imgsz": 640,
+    "iou_thresh": 0.7,
+    "conf_thresh": null,
+    "precision": 0.96813,
+    "recall": 0.93904,
+    "map50": 0.96457,
+    "map50_95": 0.89689,
+    "speed_ms": {
+      "preprocess": 1.52,
+      "inference": 129.641,
+      "loss": 0.0,
+      "postprocess": 0.53
+    },
+    "per_class": {
+      "Text": {
+        "instances": 7025,
+        "precision": 0.96276,
+        "recall": 0.9526,
+        "map50": 0.97557,
+        "map50_95": 0.94012
+      },
+      "Title": {
+        "instances": 1505,
+        "precision": 0.94313,
+        "recall": 0.94352,
+        "map50": 0.96422,
+        "map50_95": 0.80069
+      },
+      "List": {
+        "instances": 507,
+        "precision": 0.96846,
+        "recall": 0.84791,
+        "map50": 0.9002,
+        "map50_95": 0.86535
+      },
+      "Table": {
+        "instances": 453,
+        "precision": 0.98705,
+        "recall": 0.97572,
+        "map50": 0.99055,
+        "map50_95": 0.96216
+      },
+      "Figure": {
+        "instances": 489,
+        "precision": 0.97927,
+        "recall": 0.97546,
+        "map50": 0.99229,
+        "map50_95": 0.91611
+      }
+    },
+    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\robustness\\yolov8s_B_clean",
+    "copied_plots": [],
+    "delta_map50_vs_clean": 0.0,
+    "delta_map50_95_vs_clean": 0.0
+  },
+  {
+    "model": "yolov8s_B",
+    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_B\\best.pt",
+    "split": "test",
+    "condition": "blur",
+    "num_images": 990,
+    "num_instances": 9979,
+    "imgsz": 640,
+    "iou_thresh": 0.7,
+    "conf_thresh": null,
+    "precision": 0.96336,
+    "recall": 0.94205,
+    "map50": 0.96604,
+    "map50_95": 0.89511,
+    "speed_ms": {
+      "preprocess": 1.542,
+      "inference": 131.001,
+      "loss": 0.0,
+      "postprocess": 0.557
+    },
+    "per_class": {
+      "Text": {
+        "instances": 7025,
+        "precision": 0.95597,
+        "recall": 0.95616,
+        "map50": 0.98187,
+        "map50_95": 0.93443
+      },
+      "Title": {
+        "instances": 1505,
+        "precision": 0.92861,
+        "recall": 0.95073,
+        "map50": 0.96362,
+        "map50_95": 0.79771
+      },
+      "List": {
+        "instances": 507,
+        "precision": 0.96398,
+        "recall": 0.84462,
+        "map50": 0.89975,
+        "map50_95": 0.86306
+      },
+      "Table": {
+        "instances": 453,
+        "precision": 0.9866,
+        "recall": 0.97528,
+        "map50": 0.9929,
+        "map50_95": 0.9644
+      },
+      "Figure": {
+        "instances": 489,
+        "precision": 0.98163,
+        "recall": 0.98346,
+        "map50": 0.99206,
+        "map50_95": 0.91595
+      }
+    },
+    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\robustness\\yolov8s_B_blur",
+    "copied_plots": [],
+    "delta_map50_vs_clean": 0.00147,
+    "delta_map50_95_vs_clean": -0.00178
+  },
+  {
+    "model": "yolov8s_B",
+    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_B\\best.pt",
+    "split": "test",
+    "condition": "motion_blur",
+    "num_images": 990,
+    "num_instances": 9979,
+    "imgsz": 640,
+    "iou_thresh": 0.7,
+    "conf_thresh": null,
+    "precision": 0.96168,
+    "recall": 0.94412,
+    "map50": 0.9639,
+    "map50_95": 0.86117,
+    "speed_ms": {
+      "preprocess": 1.553,
+      "inference": 130.769,
+      "loss": 0.0,
+      "postprocess": 0.519
+    },
+    "per_class": {
+      "Text": {
+        "instances": 7025,
+        "precision": 0.95659,
+        "recall": 0.95488,
+        "map50": 0.97513,
+        "map50_95": 0.90757
+      },
+      "Title": {
+        "instances": 1505,
+        "precision": 0.93048,
+        "recall": 0.95155,
+        "map50": 0.95558,
+        "map50_95": 0.66938
+      },
+      "List": {
+        "instances": 507,
+        "precision": 0.96041,
+        "recall": 0.86126,
+        "map50": 0.90723,
+        "map50_95": 0.85718
+      },
+      "Table": {
+        "instances": 453,
+        "precision": 0.98852,
+        "recall": 0.9713,
+        "map50": 0.99293,
+        "map50_95": 0.95964
+      },
+      "Figure": {
+        "instances": 489,
+        "precision": 0.97238,
+        "recall": 0.9816,
+        "map50": 0.98863,
+        "map50_95": 0.91206
+      }
+    },
+    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\robustness\\yolov8s_B_motion_blur",
+    "copied_plots": [],
+    "delta_map50_vs_clean": -0.00067,
+    "delta_map50_95_vs_clean": -0.03572
+  },
+  {
+    "model": "yolov8s_B",
+    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_B\\best.pt",
+    "split": "test",
+    "condition": "gauss_noise",
+    "num_images": 990,
+    "num_instances": 9979,
+    "imgsz": 640,
+    "iou_thresh": 0.7,
+    "conf_thresh": null,
+    "precision": 0.96824,
+    "recall": 0.93729,
+    "map50": 0.96402,
+    "map50_95": 0.89506,
+    "speed_ms": {
+      "preprocess": 1.388,
+      "inference": 123.691,
+      "loss": 0.0,
+      "postprocess": 0.504
+    },
+    "per_class": {
+      "Text": {
+        "instances": 7025,
+        "precision": 0.96319,
+        "recall": 0.95358,
+        "map50": 0.97548,
+        "map50_95": 0.93934
+      },
+      "Title": {
+        "instances": 1505,
+        "precision": 0.94554,
+        "recall": 0.94419,
+        "map50": 0.96512,
+        "map50_95": 0.80222
+      },
+      "List": {
+        "instances": 507,
+        "precision": 0.97043,
+        "recall": 0.84159,
+        "map50": 0.89634,
+        "map50_95": 0.86361
+      },
+      "Table": {
+        "instances": 453,
+        "precision": 0.98449,
+        "recall": 0.97572,
+        "map50": 0.9917,
+        "map50_95": 0.96566
+      },
+      "Figure": {
+        "instances": 489,
+        "precision": 0.97754,
+        "recall": 0.97137,
+        "map50": 0.99148,
+        "map50_95": 0.90445
+      }
+    },
+    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\robustness\\yolov8s_B_gauss_noise",
+    "copied_plots": [],
+    "delta_map50_vs_clean": -0.00055,
+    "delta_map50_95_vs_clean": -0.00183
+  },
+  {
+    "model": "yolov8s_B",
+    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_B\\best.pt",
+    "split": "test",
+    "condition": "iso_noise",
+    "num_images": 990,
+    "num_instances": 9979,
+    "imgsz": 640,
+    "iou_thresh": 0.7,
+    "conf_thresh": null,
+    "precision": 0.96475,
+    "recall": 0.94305,
+    "map50": 0.96448,
+    "map50_95": 0.89701,
+    "speed_ms": {
+      "preprocess": 1.46,
+      "inference": 125.902,
+      "loss": 0.0,
+      "postprocess": 0.53
+    },
+    "per_class": {
+      "Text": {
+        "instances": 7025,
+        "precision": 0.95869,
+        "recall": 0.9573,
+        "map50": 0.97561,
+        "map50_95": 0.94032
+      },
+      "Title": {
+        "instances": 1505,
+        "precision": 0.93651,
+        "recall": 0.95071,
+        "map50": 0.96313,
+        "map50_95": 0.80107
+      },
+      "List": {
+        "instances": 507,
+        "precision": 0.96436,
+        "recall": 0.85395,
+        "map50": 0.90073,
+        "map50_95": 0.86533
+      },
+      "Table": {
+        "instances": 453,
+        "precision": 0.98667,
+        "recall": 0.97572,
+        "map50": 0.99068,
+        "map50_95": 0.96243
+      },
+      "Figure": {
+        "instances": 489,
+        "precision": 0.97751,
+        "recall": 0.97757,
+        "map50": 0.99224,
+        "map50_95": 0.91589
+      }
+    },
+    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\robustness\\yolov8s_B_iso_noise",
+    "copied_plots": [],
+    "delta_map50_vs_clean": -9e-05,
+    "delta_map50_95_vs_clean": 0.00012
+  },
+  {
+    "model": "yolov8s_B",
+    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_B\\best.pt",
+    "split": "test",
+    "condition": "brightness_contrast",
+    "num_images": 990,
+    "num_instances": 9979,
+    "imgsz": 640,
+    "iou_thresh": 0.7,
+    "conf_thresh": null,
+    "precision": 0.96742,
+    "recall": 0.93852,
+    "map50": 0.96553,
+    "map50_95": 0.89668,
+    "speed_ms": {
+      "preprocess": 1.582,
+      "inference": 127.403,
+      "loss": 0.0,
+      "postprocess": 0.499
+    },
+    "per_class": {
+      "Text": {
+        "instances": 7025,
+        "precision": 0.96242,
+        "recall": 0.95388,
+        "map50": 0.97573,
+        "map50_95": 0.93927
+      },
+      "Title": {
+        "instances": 1505,
+        "precision": 0.94591,
+        "recall": 0.94153,
+        "map50": 0.9656,
+        "map50_95": 0.79827
+      },
+      "List": {
+        "instances": 507,
+        "precision": 0.95876,
+        "recall": 0.8501,
+        "map50": 0.90068,
+        "map50_95": 0.86677
+      },
+      "Table": {
+        "instances": 453,
+        "precision": 0.98658,
+        "recall": 0.97572,
+        "map50": 0.99225,
+        "map50_95": 0.96308
+      },
+      "Figure": {
+        "instances": 489,
+        "precision": 0.98344,
+        "recall": 0.97137,
+        "map50": 0.99339,
+        "map50_95": 0.91604
+      }
+    },
+    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\robustness\\yolov8s_B_brightness_contrast",
+    "copied_plots": [],
+    "delta_map50_vs_clean": 0.00096,
+    "delta_map50_95_vs_clean": -0.00021
+  },
+  {
+    "model": "yolov8s_B",
+    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_B\\best.pt",
+    "split": "test",
+    "condition": "jpeg_compression",
+    "num_images": 990,
+    "num_instances": 9979,
+    "imgsz": 640,
+    "iou_thresh": 0.7,
+    "conf_thresh": null,
+    "precision": 0.96798,
+    "recall": 0.93921,
+    "map50": 0.96532,
+    "map50_95": 0.89647,
+    "speed_ms": {
+      "preprocess": 1.367,
+      "inference": 120.574,
+      "loss": 0.0,
+      "postprocess": 0.468
+    },
+    "per_class": {
+      "Text": {
+        "instances": 7025,
+        "precision": 0.96483,
+        "recall": 0.95287,
+        "map50": 0.97549,
+        "map50_95": 0.93909
+      },
+      "Title": {
+        "instances": 1505,
+        "precision": 0.94028,
+        "recall": 0.94817,
+        "map50": 0.96196,
+        "map50_95": 0.79628
+      },
+      "List": {
+        "instances": 507,
+        "precision": 0.9639,
+        "recall": 0.84262,
+        "map50": 0.90517,
+        "map50_95": 0.87059
+      },
+      "Table": {
+        "instances": 453,
+        "precision": 0.98939,
+        "recall": 0.97572,
+        "map50": 0.99151,
+        "map50_95": 0.96396
+      },
+      "Figure": {
+        "instances": 489,
+        "precision": 0.9815,
+        "recall": 0.97668,
+        "map50": 0.99249,
+        "map50_95": 0.91243
+      }
+    },
+    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\robustness\\yolov8s_B_jpeg_compression",
+    "copied_plots": [],
+    "delta_map50_vs_clean": 0.00075,
+    "delta_map50_95_vs_clean": -0.00042
+  },
+  {
+    "model": "yolov8s_B",
+    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_B\\best.pt",
+    "split": "test",
+    "condition": "combined_scan",
+    "num_images": 990,
+    "num_instances": 9979,
+    "imgsz": 640,
+    "iou_thresh": 0.7,
+    "conf_thresh": null,
+    "precision": 0.95889,
+    "recall": 0.92204,
+    "map50": 0.95449,
+    "map50_95": 0.87425,
+    "speed_ms": {
+      "preprocess": 1.24,
+      "inference": 119.95,
+      "loss": 0.0,
+      "postprocess": 0.52
+    },
+    "per_class": {
+      "Text": {
+        "instances": 7025,
+        "precision": 0.94972,
+        "recall": 0.93294,
+        "map50": 0.96846,
+        "map50_95": 0.91794
+      },
+      "Title": {
+        "instances": 1505,
+        "precision": 0.93424,
+        "recall": 0.93289,
+        "map50": 0.95474,
+        "map50_95": 0.78273
+      },
+      "List": {
+        "instances": 507,
+        "precision": 0.96411,
+        "recall": 0.83629,
+        "map50": 0.88751,
+        "map50_95": 0.84502
+      },
+      "Table": {
+        "instances": 453,
+        "precision": 0.96744,
+        "recall": 0.95585,
+        "map50": 0.9809,
+        "map50_95": 0.93659
+      },
+      "Figure": {
+        "instances": 489,
+        "precision": 0.97898,
+        "recall": 0.95223,
+        "map50": 0.98086,
+        "map50_95": 0.88895
+      }
+    },
+    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\robustness\\yolov8s_B_combined_scan",
+    "copied_plots": [],
+    "delta_map50_vs_clean": -0.01008,
+    "delta_map50_95_vs_clean": -0.02264
+  }
+]

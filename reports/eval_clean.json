@@ -1,0 +1,262 @@
+[
+  {
+    "model": "yolov8s_A",
+    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_A\\best.pt",
+    "split": "val",
+    "condition": "val",
+    "num_images": 2010,
+    "num_instances": 20862,
+    "imgsz": 640,
+    "iou_thresh": 0.7,
+    "conf_thresh": null,
+    "precision": 0.945,
+    "recall": 0.94582,
+    "map50": 0.96382,
+    "map50_95": 0.89913,
+    "speed_ms": {
+      "preprocess": 1.097,
+      "inference": 93.46,
+      "loss": 0.0,
+      "postprocess": 0.477
+    },
+    "per_class": {
+      "Text": {
+        "instances": 14881,
+        "precision": 0.96056,
+        "recall": 0.97366,
+        "map50": 0.98477,
+        "map50_95": 0.94932
+      },
+      "Title": {
+        "instances": 3204,
+        "precision": 0.97721,
+        "recall": 0.96371,
+        "map50": 0.982,
+        "map50_95": 0.83655
+      },
+      "List": {
+        "instances": 997,
+        "precision": 0.88302,
+        "recall": 0.85657,
+        "map50": 0.88776,
+        "map50_95": 0.84783
+      },
+      "Table": {
+        "instances": 865,
+        "precision": 0.95897,
+        "recall": 0.97269,
+        "map50": 0.98435,
+        "map50_95": 0.95227
+      },
+      "Figure": {
+        "instances": 915,
+        "precision": 0.94526,
+        "recall": 0.96245,
+        "map50": 0.98023,
+        "map50_95": 0.90966
+      }
+    },
+    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\eval\\yolov8s_A_val",
+    "copied_plots": [
+      "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\reports\\figures\\eval_yolov8s_A_val_confusion_matrix.png",
+      "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\reports\\figures\\eval_yolov8s_A_val_confusion_matrix_normalized.png",
+      "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\reports\\figures\\eval_yolov8s_A_val_BoxPR_curve.png",
+      "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\reports\\figures\\eval_yolov8s_A_val_BoxF1_curve.png"
+    ]
+  },
+  {
+    "model": "yolov8s_A",
+    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_A\\best.pt",
+    "split": "test",
+    "condition": "test",
+    "num_images": 990,
+    "num_instances": 9979,
+    "imgsz": 640,
+    "iou_thresh": 0.7,
+    "conf_thresh": null,
+    "precision": 0.95021,
+    "recall": 0.95079,
+    "map50": 0.96354,
+    "map50_95": 0.89867,
+    "speed_ms": {
+      "preprocess": 1.175,
+      "inference": 99.923,
+      "loss": 0.0,
+      "postprocess": 0.781
+    },
+    "per_class": {
+      "Text": {
+        "instances": 7025,
+        "precision": 0.94885,
+        "recall": 0.96698,
+        "map50": 0.97446,
+        "map50_95": 0.93934
+      },
+      "Title": {
+        "instances": 1505,
+        "precision": 0.96594,
+        "recall": 0.96279,
+        "map50": 0.97801,
+        "map50_95": 0.82674
+      },
+      "List": {
+        "instances": 507,
+        "precision": 0.88109,
+        "recall": 0.85996,
+        "map50": 0.88222,
+        "map50_95": 0.83693
+      },
+      "Table": {
+        "instances": 453,
+        "precision": 0.97558,
+        "recall": 0.98234,
+        "map50": 0.98976,
+        "map50_95": 0.95914
+      },
+      "Figure": {
+        "instances": 489,
+        "precision": 0.9796,
+        "recall": 0.98188,
+        "map50": 0.99322,
+        "map50_95": 0.93121
+      }
+    },
+    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\eval\\yolov8s_A_test",
+    "copied_plots": [
+      "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\reports\\figures\\eval_yolov8s_A_test_confusion_matrix.png",
+      "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\reports\\figures\\eval_yolov8s_A_test_confusion_matrix_normalized.png",
+      "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\reports\\figures\\eval_yolov8s_A_test_BoxPR_curve.png",
+      "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\reports\\figures\\eval_yolov8s_A_test_BoxF1_curve.png"
+    ]
+  },
+  {
+    "model": "yolov8s_B",
+    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_B\\best.pt",
+    "split": "val",
+    "condition": "val",
+    "num_images": 2010,
+    "num_instances": 20862,
+    "imgsz": 640,
+    "iou_thresh": 0.7,
+    "conf_thresh": null,
+    "precision": 0.95695,
+    "recall": 0.94246,
+    "map50": 0.96412,
+    "map50_95": 0.89303,
+    "speed_ms": {
+      "preprocess": 1.129,
+      "inference": 96.863,
+      "loss": 0.0,
+      "postprocess": 0.374
+    },
+    "per_class": {
+      "Text": {
+        "instances": 14881,
+        "precision": 0.959,
+        "recall": 0.96517,
+        "map50": 0.985,
+        "map50_95": 0.94927
+      },
+      "Title": {
+        "instances": 3204,
+        "precision": 0.94925,
+        "recall": 0.95745,
+        "map50": 0.96512,
+        "map50_95": 0.8106
+      },
+      "List": {
+        "instances": 997,
+        "precision": 0.94938,
+        "recall": 0.84754,
+        "map50": 0.89703,
+        "map50_95": 0.85255
+      },
+      "Table": {
+        "instances": 865,
+        "precision": 0.97347,
+        "recall": 0.97563,
+        "map50": 0.98893,
+        "map50_95": 0.95662
+      },
+      "Figure": {
+        "instances": 915,
+        "precision": 0.95363,
+        "recall": 0.96651,
+        "map50": 0.98452,
+        "map50_95": 0.8961
+      }
+    },
+    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\eval\\yolov8s_B_val",
+    "copied_plots": [
+      "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\reports\\figures\\eval_yolov8s_B_val_confusion_matrix.png",
+      "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\reports\\figures\\eval_yolov8s_B_val_confusion_matrix_normalized.png",
+      "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\reports\\figures\\eval_yolov8s_B_val_BoxPR_curve.png",
+      "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\reports\\figures\\eval_yolov8s_B_val_BoxF1_curve.png"
+    ]
+  },
+  {
+    "model": "yolov8s_B",
+    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_B\\best.pt",
+    "split": "test",
+    "condition": "test",
+    "num_images": 990,
+    "num_instances": 9979,
+    "imgsz": 640,
+    "iou_thresh": 0.7,
+    "conf_thresh": null,
+    "precision": 0.96813,
+    "recall": 0.93904,
+    "map50": 0.96457,
+    "map50_95": 0.89689,
+    "speed_ms": {
+      "preprocess": 1.172,
+      "inference": 98.831,
+      "loss": 0.0,
+      "postprocess": 0.546
+    },
+    "per_class": {
+      "Text": {
+        "instances": 7025,
+        "precision": 0.96276,
+        "recall": 0.9526,
+        "map50": 0.97557,
+        "map50_95": 0.94012
+      },
+      "Title": {
+        "instances": 1505,
+        "precision": 0.94313,
+        "recall": 0.94352,
+        "map50": 0.96422,
+        "map50_95": 0.80069
+      },
+      "List": {
+        "instances": 507,
+        "precision": 0.96846,
+        "recall": 0.84791,
+        "map50": 0.9002,
+        "map50_95": 0.86535
+      },
+      "Table": {
+        "instances": 453,
+        "precision": 0.98705,
+        "recall": 0.97572,
+        "map50": 0.99055,
+        "map50_95": 0.96216
+      },
+      "Figure": {
+        "instances": 489,
+        "precision": 0.97927,
+        "recall": 0.97546,
+        "map50": 0.99229,
+        "map50_95": 0.91611
+      }
+    },
+    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\eval\\yolov8s_B_test",
+    "copied_plots": [
+      "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\reports\\figures\\eval_yolov8s_B_test_confusion_matrix.png",
+      "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\reports\\figures\\eval_yolov8s_B_test_confusion_matrix_normalized.png",
+      "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\reports\\figures\\eval_yolov8s_B_test_BoxPR_curve.png",
+      "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\reports\\figures\\eval_yolov8s_B_test_BoxF1_curve.png"
+    ]
+  }
+]
