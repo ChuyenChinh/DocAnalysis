@@ -180,6 +180,14 @@ def build_isolated_subset(
     return subset_root
 
 
+def to_repo_relative(path: Path) -> str:
+    """Return portable POSIX path relative to repo root when possible."""
+    try:
+        return path.resolve().relative_to(ROOT).as_posix()
+    except ValueError:
+        return path.resolve().as_posix()
+
+
 def copy_eval_plots(save_dir: Path, figures_dir: Path, prefix: str) -> List[str]:
     """Copy key Ultralytics plots (confusion matrix, PR/F1 curves) into reports/figures/."""
     figures_dir.mkdir(parents=True, exist_ok=True)
@@ -189,7 +197,7 @@ def copy_eval_plots(save_dir: Path, figures_dir: Path, prefix: str) -> List[str]
         if src.exists():
             dst = figures_dir / f"{prefix}_{fname}"
             shutil.copy2(src, dst)
-            copied.append(str(dst))
+            copied.append(to_repo_relative(dst))
     return copied
 
 
@@ -259,7 +267,7 @@ def evaluate_checkpoint(
 
     return {
         "model": run_name,
-        "weights": str(weights_path),
+        "weights": to_repo_relative(weights_path),
         "split": split,
         "condition": eval_tag,
         "num_images": len(split_images),
@@ -273,7 +281,7 @@ def evaluate_checkpoint(
         "map50_95": round(float(metrics.box.map), 5),
         "speed_ms": {k: round(float(v), 3) for k, v in getattr(metrics, "speed", {}).items()},
         "per_class": per_class,
-        "save_dir": str(save_dir),
+        "save_dir": to_repo_relative(save_dir),
         "copied_plots": copied_plots,
     }
 

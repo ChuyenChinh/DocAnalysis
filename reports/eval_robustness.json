@@ -1,7 +1,7 @@
 [
   {
     "model": "yolov8s_A",
-    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_A\\best.pt",
+    "weights": "model/yolov8s_A/best.pt",
     "split": "test",
     "condition": "clean",
     "num_images": 990,
@@ -56,14 +56,14 @@
         "map50_95": 0.93121
       }
     },
-    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\robustness\\yolov8s_A_clean",
+    "save_dir": "runs/robustness/yolov8s_A_clean",
     "copied_plots": [],
     "delta_map50_vs_clean": 0.0,
     "delta_map50_95_vs_clean": 0.0
   },
   {
     "model": "yolov8s_A",
-    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_A\\best.pt",
+    "weights": "model/yolov8s_A/best.pt",
     "split": "test",
     "condition": "blur",
     "num_images": 990,
@@ -118,14 +118,14 @@
         "map50_95": 0.46952
       }
     },
-    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\robustness\\yolov8s_A_blur",
+    "save_dir": "runs/robustness/yolov8s_A_blur",
     "copied_plots": [],
     "delta_map50_vs_clean": -0.4018,
     "delta_map50_95_vs_clean": -0.436
   },
   {
     "model": "yolov8s_A",
-    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_A\\best.pt",
+    "weights": "model/yolov8s_A/best.pt",
     "split": "test",
     "condition": "motion_blur",
     "num_images": 990,
@@ -180,14 +180,14 @@
         "map50_95": 0.89931
       }
     },
-    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\robustness\\yolov8s_A_motion_blur",
+    "save_dir": "runs/robustness/yolov8s_A_motion_blur",
     "copied_plots": [],
     "delta_map50_vs_clean": -0.02261,
     "delta_map50_95_vs_clean": -0.08071
   },
   {
     "model": "yolov8s_A",
-    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_A\\best.pt",
+    "weights": "model/yolov8s_A/best.pt",
     "split": "test",
     "condition": "gauss_noise",
     "num_images": 990,
@@ -242,14 +242,14 @@
         "map50_95": 0.92816
       }
     },
-    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\robustness\\yolov8s_A_gauss_noise",
+    "save_dir": "runs/robustness/yolov8s_A_gauss_noise",
     "copied_plots": [],
     "delta_map50_vs_clean": -0.00139,
     "delta_map50_95_vs_clean": -0.00417
   },
   {
     "model": "yolov8s_A",
-    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_A\\best.pt",
+    "weights": "model/yolov8s_A/best.pt",
     "split": "test",
     "condition": "iso_noise",
     "num_images": 990,
@@ -304,14 +304,14 @@
         "map50_95": 0.93137
       }
     },
-    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\robustness\\yolov8s_A_iso_noise",
+    "save_dir": "runs/robustness/yolov8s_A_iso_noise",
     "copied_plots": [],
     "delta_map50_vs_clean": 0.00053,
     "delta_map50_95_vs_clean": -0.00038
   },
   {
     "model": "yolov8s_A",
-    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_A\\best.pt",
+    "weights": "model/yolov8s_A/best.pt",
     "split": "test",
     "condition": "brightness_contrast",
     "num_images": 990,
@@ -366,14 +366,14 @@
         "map50_95": 0.75029
       }
     },
-    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\robustness\\yolov8s_A_brightness_contrast",
+    "save_dir": "runs/robustness/yolov8s_A_brightness_contrast",
     "copied_plots": [],
     "delta_map50_vs_clean": -0.06664,
     "delta_map50_95_vs_clean": -0.10725
   },
   {
     "model": "yolov8s_A",
-    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_A\\best.pt",
+    "weights": "model/yolov8s_A/best.pt",
     "split": "test",
     "condition": "jpeg_compression",
     "num_images": 990,
@@ -428,14 +428,14 @@
         "map50_95": 0.92775
       }
     },
-    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\robustness\\yolov8s_A_jpeg_compression",
+    "save_dir": "runs/robustness/yolov8s_A_jpeg_compression",
     "copied_plots": [],
     "delta_map50_vs_clean": 0.00014,
     "delta_map50_95_vs_clean": -0.00139
   },
   {
     "model": "yolov8s_A",
-    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_A\\best.pt",
+    "weights": "model/yolov8s_A/best.pt",
     "split": "test",
     "condition": "combined_scan",
     "num_images": 990,
@@ -490,14 +490,14 @@
         "map50_95": 0.42349
       }
     },
-    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\robustness\\yolov8s_A_combined_scan",
+    "save_dir": "runs/robustness/yolov8s_A_combined_scan",
     "copied_plots": [],
     "delta_map50_vs_clean": -0.42,
     "delta_map50_95_vs_clean": -0.44573
   },
   {
     "model": "yolov8s_B",
-    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_B\\best.pt",
+    "weights": "model/yolov8s_B/best.pt",
     "split": "test",
     "condition": "clean",
     "num_images": 990,
@@ -552,14 +552,14 @@
         "map50_95": 0.91611
       }
     },
-    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\robustness\\yolov8s_B_clean",
+    "save_dir": "runs/robustness/yolov8s_B_clean",
     "copied_plots": [],
     "delta_map50_vs_clean": 0.0,
     "delta_map50_95_vs_clean": 0.0
   },
   {
     "model": "yolov8s_B",
-    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_B\\best.pt",
+    "weights": "model/yolov8s_B/best.pt",
     "split": "test",
     "condition": "blur",
     "num_images": 990,
@@ -614,14 +614,14 @@
         "map50_95": 0.91595
       }
     },
-    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\robustness\\yolov8s_B_blur",
+    "save_dir": "runs/robustness/yolov8s_B_blur",
     "copied_plots": [],
     "delta_map50_vs_clean": 0.00147,
     "delta_map50_95_vs_clean": -0.00178
   },
   {
     "model": "yolov8s_B",
-    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_B\\best.pt",
+    "weights": "model/yolov8s_B/best.pt",
     "split": "test",
     "condition": "motion_blur",
     "num_images": 990,
@@ -676,14 +676,14 @@
         "map50_95": 0.91206
       }
     },
-    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\robustness\\yolov8s_B_motion_blur",
+    "save_dir": "runs/robustness/yolov8s_B_motion_blur",
     "copied_plots": [],
     "delta_map50_vs_clean": -0.00067,
     "delta_map50_95_vs_clean": -0.03572
   },
   {
     "model": "yolov8s_B",
-    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_B\\best.pt",
+    "weights": "model/yolov8s_B/best.pt",
     "split": "test",
     "condition": "gauss_noise",
     "num_images": 990,
@@ -738,14 +738,14 @@
         "map50_95": 0.90445
       }
     },
-    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\robustness\\yolov8s_B_gauss_noise",
+    "save_dir": "runs/robustness/yolov8s_B_gauss_noise",
     "copied_plots": [],
     "delta_map50_vs_clean": -0.00055,
     "delta_map50_95_vs_clean": -0.00183
   },
   {
     "model": "yolov8s_B",
-    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_B\\best.pt",
+    "weights": "model/yolov8s_B/best.pt",
     "split": "test",
     "condition": "iso_noise",
     "num_images": 990,
@@ -800,14 +800,14 @@
         "map50_95": 0.91589
       }
     },
-    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\robustness\\yolov8s_B_iso_noise",
+    "save_dir": "runs/robustness/yolov8s_B_iso_noise",
     "copied_plots": [],
     "delta_map50_vs_clean": -9e-05,
     "delta_map50_95_vs_clean": 0.00012
   },
   {
     "model": "yolov8s_B",
-    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_B\\best.pt",
+    "weights": "model/yolov8s_B/best.pt",
     "split": "test",
     "condition": "brightness_contrast",
     "num_images": 990,
@@ -862,14 +862,14 @@
         "map50_95": 0.91604
       }
     },
-    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\robustness\\yolov8s_B_brightness_contrast",
+    "save_dir": "runs/robustness/yolov8s_B_brightness_contrast",
     "copied_plots": [],
     "delta_map50_vs_clean": 0.00096,
     "delta_map50_95_vs_clean": -0.00021
   },
   {
     "model": "yolov8s_B",
-    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_B\\best.pt",
+    "weights": "model/yolov8s_B/best.pt",
     "split": "test",
     "condition": "jpeg_compression",
     "num_images": 990,
@@ -924,14 +924,14 @@
         "map50_95": 0.91243
       }
     },
-    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\robustness\\yolov8s_B_jpeg_compression",
+    "save_dir": "runs/robustness/yolov8s_B_jpeg_compression",
     "copied_plots": [],
     "delta_map50_vs_clean": 0.00075,
     "delta_map50_95_vs_clean": -0.00042
   },
   {
     "model": "yolov8s_B",
-    "weights": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\model\\yolov8s_B\\best.pt",
+    "weights": "model/yolov8s_B/best.pt",
     "split": "test",
     "condition": "combined_scan",
     "num_images": 990,
@@ -986,7 +986,7 @@
         "map50_95": 0.88895
       }
     },
-    "save_dir": "C:\\Users\\nguye\\OneDrive\\Ta\u0300i li\u00ea\u0323u\\HK261\\\u0110ATH\\DocAnalysis\\runs\\robustness\\yolov8s_B_combined_scan",
+    "save_dir": "runs/robustness/yolov8s_B_combined_scan",
     "copied_plots": [],
     "delta_map50_vs_clean": -0.01008,
     "delta_map50_95_vs_clean": -0.02264
