@@ -2,12 +2,6 @@
 data/raw/
 data/processed/
 
-# Training outputs and weights
-runs/
-*.pt
-*.onnx
-*.engine
-
 # Python
 __pycache__/
 *.py[cod]
@@ -29,3 +23,5 @@ wandb/
 *.zip
 *.tar
 *.tar.gz
+
+tests 
